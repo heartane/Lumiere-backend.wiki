@@ -1,7 +1,7 @@
 <br/>
 <p align="center">
 <a href="https://www.lumieregallery.site">
-<img width='30%' src='https://user-images.githubusercontent.com/83930702/143862715-087cd8d7-a5b8-452b-8044-ebc69a47e248.png' alt='루미에르 로고' /> </a> </p>
+<img width='40%' src='https://user-images.githubusercontent.com/83930702/143862715-087cd8d7-a5b8-452b-8044-ebc69a47e248.png' alt='루미에르 로고' /> </a> </p>
   <h3 align='center'>Welcome to the Lumiere Wiki!</h3>
 <p align='center'>
   <a href=""><strong>Prototype</strong></a> ·
@@ -18,14 +18,14 @@
 ***
 ## 🎨 Introduction to Lumiere
 
-**Lumiere는 아마추어 신입작가분들의 작품을 지원하고 소비자와 이어주는 이커머스 플랫폼 입니다.**
+**Lumiere는 아마추어 신입 작가분들의 작품을 지원하고 소비자와 이어주는 이커머스 플랫폼 입니다.**
 
 
-:mag: 캔버스 작품에 한 걸음 다가가고 싶으시다면, <br/>
-:mag: 내 취향을 알아가고 보다 합리적인 가격으로 작품을 구입하고 싶으시다면, <br/>
+:mag: 캔버스화에 한 걸음 다가가고 싶으시다면, <br/>
+:mag: 내 취향을 알아가고 보다 합리적인 가격으로 그림을 구입하고 싶으시다면, <br/>
 <br/>
-:eyes: 겹겹이 쌓아두며 잊혀가기엔 아까운 캔버스 작품이 있으시다면, <br/>
-:eyes: 자신의 이야기를 표현한 작품을 세상에 내놓고 빛을 판매해보고 싶으시다면,
+:eyes: 겹겹이 쌓아두며 잊혀가기엔 못내 안타까운 캔버스작이 있으시다면, <br/>
+:eyes: 자신의 표현이 투영된 소중한 이 작품을 표면 위로 드러내고 싶으시다면,
 
 Lumiere에서 아래와 같은 서비스를 이용해보세요!
 
