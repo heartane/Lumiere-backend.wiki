@@ -55,11 +55,11 @@ Lumiere에서 아래와 같은 서비스를 이용해보세요!
   <img alt="javascript" src="https://img.shields.io/badge/javascript-f39c12?style=for-the-badge&logo=JavaScript"> 
 <br/>
   <img alt="nodejs" src="https://img.shields.io/badge/nodejs-2980B9?style=for-the-badge&amp;logo=Node.js"> ·
-  <img alt="express" src="https://img.shields.io/badge/express-2980B9?style=for-the-badge&amp;logo=express"> ·
-  <img alt="gitbook" src="https://img.shields.io/badge/gitbook-2980B9?style=for-the-badge&amp;logo=gitbook"> ·
+  <img alt="express" src="https://img.shields.io/badge/express-2980B9?style=for-the-badge&amp;logo=express">  ·
   <img alt="mongodb" src="https://img.shields.io/badge/mongodb atlas-2980B9?style=for-the-badge&amp;logo=mongodb"> ·
   <img alt="mongoose" src="https://img.shields.io/badge/mongoose-2980B9?style=for-the-badge&amp;logo=mongodb"> ·
-  <img alt="compass" src="https://img.shields.io/badge/compass-2980B9?style=for-the-badge&amp;logo=mongodb"> 
+  <img alt="compass" src="https://img.shields.io/badge/compass-2980B9?style=for-the-badge&amp;logo=mongodb"> ·
+  <img alt="gitbook" src="https://img.shields.io/badge/gitbook-2980B9?style=for-the-badge&amp;logo=gitbook"> 
 <br/>
   <img alt="github" src="https://img.shields.io/badge/github action-27AE60?style=for-the-badge&amp;logo=github"> ·
   <img alt="codepipeline" src="https://img.shields.io/badge/codepipeline-27AE60?style=for-the-badge&amp;logo=Amazon%20AWS"> ·
