@@ -83,19 +83,19 @@ Lumiere에서 아래와 같은 서비스를 이용해보세요!
   </thead>
   <tbody>
    <tr>
-     <td> <a href="https://github.com/heartane">진가람</a> </td>
-     <td> 💻 Back-end </td>
+     <td> 진가람(Me) </td>
+     <td> 💻 <strong>Back-end</strong> </td>
    </tr>
    <tr>
-     <td> <a href="https://github.com/linehyang">김정훈</a> </td>
+     <td> 김정훈 </td>
      <td> 💻 Front-end </td>
    </tr>
    <tr>
-     <td> <a href="https://github.com/developerjhp">박진현</a> </td>
+     <td> 박진현 </td>
      <td> 💻 Front-end </td>
    </tr>
    <tr>
-     <td> <a href="https://github.com/devTiana">최소훈</a> </td>
+     <td> 최소훈 </td>
      <td> 💻 Front-end </td>
    </tr>
   </tbody>
