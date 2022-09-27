@@ -198,21 +198,10 @@
 
 <details>
 <summary> <b> 결제/배송 관리 </b>  </summary>
-<br/>
-<blockquote>
-<details>
-<summary> 로그인 </summary>
 <div markdown="1">
- <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146807161-03b686d2-b3b7-41a9-bbac-b498df0e350b.gif">
-</div>
-</details>
-<details>
-<summary> 결제/배송 관리</summary>
-<div markdown="2">
  <img alt="javascript" src="https://user-images.githubusercontent.com/83056347/146809913-3e267a6d-92c1-4f88-9389-03783313efb7.gif">
 </div>
-</details>
-</blockquote>
+<br/>
 </details>
 
 <details>
