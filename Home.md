@@ -4,7 +4,7 @@
 <img width='40%' src='https://user-images.githubusercontent.com/83930702/143862715-087cd8d7-a5b8-452b-8044-ebc69a47e248.png' alt='루미에르 로고' /> </a> </p>
   <h3 align='center'>Welcome to the Lumiere Wiki!</h3>
 <p align='center'>
-  <a href=""><strong>Prototype</strong></a> ·
+  <a href="https://github.com/heartane/Lumiere-backend/wiki/Prototype"><strong>Prototype</strong></a> ·
   <a href="https://github.com/heartane/Lumiere-backend/wiki/Final-App-View"><strong>Final App View</strong></a> ·
   <a href="https://minimanimo.gitbook.io/lumiere-api/"><strong>API Docs</strong></a>  ·
   <a href="https://github.com/codestates/Lumiere/issues?q=is%3Aissue+is%3Aclosed+assignee%3Aheartane"><strong>Old issues</strong></a> 
